@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 222 47% 8%;
+    --foreground: 210 37% 96%;
+    --card: 210 37% 17%;
+    --card-foreground: 210 37% 96%;
+    --popover: 210 37% 17%;
+    --popover-foreground: 210 37% 96%;
+    --primary: 202 71% 52%;
+    --primary-foreground: 211 53% 11%;
+    --secondary: 210 30% 22%;
+    --secondary-foreground: 210 37% 96%;
+    --muted: 210 30% 22%;
+    --muted-foreground: 209 25% 64%;
+    --accent: 210 30% 24%;
+    --accent-foreground: 210 37% 96%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 210 37% 96%;
+    --border: 210 28% 27%;
+    --input: 210 28% 27%;
+    --ring: 202 71% 52%;
+    --chart-1: 202 71% 52%;
+    --chart-2: 145 63% 42%;
+    --chart-3: 35 85% 55%;
+    --chart-4: 280 60% 60%;
+    --chart-5: 340 75% 58%;
+    --radius: 0.5rem;
+    --font-heading: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    --font-body: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    --sidebar-background: 210 37% 14%;
+    --sidebar-foreground: 210 37% 96%;
+    --sidebar-primary: 202 71% 52%;
+    --sidebar-primary-foreground: 211 53% 11%;
+    --sidebar-accent: 210 30% 22%;
+    --sidebar-accent-foreground: 210 37% 96%;
+    --sidebar-border: 210 28% 27%;
+    --sidebar-ring: 202 71% 52%;
+  }
+
+  .dark {
+    --background: 222 47% 8%;
+    --foreground: 210 37% 96%;
+    --card: 210 37% 17%;
+    --card-foreground: 210 37% 96%;
+    --popover: 210 37% 17%;
+    --popover-foreground: 210 37% 96%;
+    --primary: 202 71% 52%;
+    --primary-foreground: 211 53% 11%;
+    --secondary: 210 30% 22%;
+    --secondary-foreground: 210 37% 96%;
+    --muted: 210 30% 22%;
+    --muted-foreground: 209 25% 64%;
+    --accent: 210 30% 24%;
+    --accent-foreground: 210 37% 96%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 210 37% 96%;
+    --border: 210 28% 27%;
+    --input: 210 28% 27%;
+    --ring: 202 71% 52%;
+    --sidebar-background: 210 37% 14%;
+    --sidebar-foreground: 210 37% 96%;
+    --sidebar-primary: 202 71% 52%;
+    --sidebar-primary-foreground: 211 53% 11%;
+    --sidebar-accent: 210 30% 22%;
+    --sidebar-accent-foreground: 210 37% 96%;
+    --sidebar-border: 210 28% 27%;
+    --sidebar-ring: 202 71% 52%;
+  }
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply text-foreground font-body antialiased;
+    background-color: hsl(var(--background));
+    background-image:
+      radial-gradient(900px 700px at 0% 0%, hsl(217 91% 60% / 0.30), transparent 52%),
+      radial-gradient(900px 700px at 100% 0%, hsl(245 80% 62% / 0.26), transparent 52%),
+      radial-gradient(900px 700px at 0% 100%, hsl(199 89% 55% / 0.24), transparent 52%),
+      radial-gradient(900px 700px at 100% 100%, hsl(230 85% 58% / 0.28), transparent 52%),
+      radial-gradient(1200px 900px at 50% 50%, hsl(222 50% 9%), hsl(224 55% 4%) 75%);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+}
